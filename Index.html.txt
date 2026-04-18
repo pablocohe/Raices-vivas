@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Interactivo - Raíces Vivas</title>
+    <style>
+        :root {
+            --azul-marino: #002347;
+            --azul-fuerte: #00509d;
+            --azul-oceano: #0077b6;
+            --azul-claro: #caf0f8;
+            --gris-fondo: #f8f9fa;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            margin: 0;
+            background-color: var(--gris-fondo);
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--azul-marino), var(--azul-fuerte));
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .container { max-width: 1100px; margin: auto; padding: 20px; }
+
+        section {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-top: 6px solid var(--azul-fuerte);
+        }
+
+        h2 { color: var(--azul-marino); border-bottom: 2px solid var(--azul-claro); padding-bottom: 10px; }
+
+        /* Estilo para las Tablas de los Documentos */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.9rem;
+        }
+
+        table th {
+            background-color: var(--azul-fuerte);
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+
+        table td {
+            padding: 10px;
+            border: 1px solid #dee2e6;
+        }
+
+        tr:nth-child(even) { background-color: #f2f8ff; }
+
+        .btn-descarga {
+            display: inline-block;
+            background: var(--azul-oceano);
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        .btn-descarga:hover { background: var(--azul-marino); transform: translateY(-2px); }
+
+        .badge {
+            background: var(--azul-claro);
+            color: var(--azul-marino);
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Portafolio de Evidencias Digital</h1>
+    <p>Proyecto: <strong>Raíces Vivas</strong> | Pablo Samuel Cortés Hernández</p>
+</header>
+
+<div class="container">
+
+    <section>
+        <h2><span class="badge">Fase 1</span> Planificación y Justificación</h2>
+        <p><strong>Objetivo General:</strong> Fortalecer la identidad cultural en la comunidad mediante talleres, eventos y difusión digital para rescatar tradiciones en riesgo.</p>
+        
+        <h3>Metas del Proyecto:</h3>
+        <ul>
+            <li>Aplicar 30 encuestas a jóvenes en 2 semanas.</li>
+            <li>Realizar 5 entrevistas a adultos mayores.</li>
+            <li>Alcanzar 100 seguidores en redes sociales.</li>
+        </ul>
+        <a href="CortesHernandez_Pablo_ M23S1F1.pdf" class="btn-descarga" download>📥 Descargar Documento Completo</a>
+    </section>
+
+    <section>
+        <h2><span class="badge">Fase 2</span> Organización de Recursos</h2>
+        <p>A continuación se detallan los recursos necesarios para las actividades previas y de desarrollo:</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Actividad</th>
+                    <th>Recursos Materiales</th>
+                    <th>Recursos Tecnológicos</th>
+                    <th>Responsable</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Investigación y Diagnóstico</td>
+                    <td>Hojas, bolígrafos</td>
+                    <td>Google Forms / Computadora</td>
+                    <td>Coordinador y Voluntarios</td>
+                </tr>
+                <tr>
+                    <td>Planificación Digital</td>
+                    <td>Espacio físico</td>
+                    <td>Smartphone / Internet</td>
+                    <td>Administrador de redes</td>
+                </tr>
+                <tr>
+                    <td>Ejecución de Talleres</td>
+                    <td>Instrumentos, artesanías</td>
+                    <td>Reproductor de audio</td>
+                    <td>Maestros tradicionales</td>
+                </tr>
+            </tbody>
+        </table>
+        <a href="CortesHernandez_Pablo_ M23S2F3.docx" class="btn-descarga" download>📥 Descargar Tabla de Recursos</a>
+    </section>
+
+    <section>
+        <h2><span class="badge">Fase 3</span> Gestión y Control de Calidad</h2>
+        <p>Análisis de posibles escenarios para el éxito del proyecto:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Escenario</th>
+                    <th>Descripción</th>
+                    <th>Propuesta de Solución</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>El Mejor</strong></td>
+                    <td>Alta participación juvenil (>30 inscritos).</td>
+                    <td>Crear red de "Jóvenes Embajadores".</td>
+                </tr>
+                <tr>
+                    <td><strong>El Peor</strong></td>
+                    <td>Desinterés o falta de asistentes.</td>
+                    <td>Cambiar a contenido 100% digital (TikTok/Reels).</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <h3>Estándares de Seguimiento:</h3>
+        <ul>
+            <li><strong>Retención:</strong> Lograr que el 70% de los participantes concluya el programa.</li>
+            <li><strong>Consistencia:</strong> Publicar 2 contenidos digitales por semana.</li>
+        </ul>
+        <a href="CortesHernandez_Pablo_M23S3F6.pdf" class="btn-descarga" download>📥 Descargar Estándares y Reflexión</a>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Portafolio Académico - Pablo Samuel Cortés Hernández</p>
+    <p>Grupo: M23C1G58-011 | Prepa en Línea-SEP</p>
+</footer>
+
+</body>
+</html>
